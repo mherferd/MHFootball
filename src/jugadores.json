@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "nombre": "Vinícius Júnior",
+    "equipo_actual": "Real Madrid",
+    "posicion_principal": "Extremo Izquierdo",
+    "nacionalidad": "Brasil",
+    "goles_ultima_temporada": 22,
+    "edad": 24,
+    "numero_camiseta": 7,
+    "altura_cm": 176
+  },
+  {
+    "id": 2,
+    "nombre": "Kylian Mbappé",
+    "equipo_actual": "Real Madrid",
+    "posicion_principal": "Delantero",
+    "nacionalidad": "Francia",
+    "goles_ultima_temporada": 44,
+    "edad": 25,
+    "numero_camiseta": 9,
+    "altura_cm": 178
+  },
+  {
+    "id": 3,
+    "nombre": "Jude Bellingham",
+    "equipo_actual": "Real Madrid",
+    "posicion_principal": "Centrocampista",
+    "nacionalidad": "Inglaterra",
+    "goles_ultima_temporada": 15,
+    "edad": 20,
+    "numero_camiseta": 5,
+    "altura_cm": 186
+  },
+  {
+    "id": 4,
+    "nombre": "Rodrygo",
+    "equipo_actual": "Real Madrid",
+    "posicion_principal": "Extremo Derecho",
+    "nacionalidad": "Brasil",
+    "goles_ultima_temporada": 14,
+    "edad": 23,
+    "numero_camiseta": 11,
+    "altura_cm": 174
+  },
+  {
+    "id": 5,
+    "nombre": "Franco Mastantuono",
+    "equipo_actual": "Real Madrid",
+    "posicion_principal": "Centrocampista",
+    "nacionalidad": "Argentina",
+    "goles_ultima_temporada": 7,
+    "edad": 16,
+    "numero_camiseta": 40,
+    "altura_cm": 174
+  },
+  {
+    "id": 6,
+    "nombre": "Lamine Yamal",
+    "equipo_actual": "FC Barcelona",
+    "posicion_principal": "Extremo Derecho",
+    "nacionalidad": "España",
+    "goles_ultima_temporada": 18,
+    "edad": 17,
+    "numero_camiseta": 19,
+    "altura_cm": 180
+  },
+  {
+    "id": 7,
+    "nombre": "Robert Lewandowski",
+    "equipo_actual": "FC Barcelona",
+    "posicion_principal": "Delantero",
+    "nacionalidad": "Polonia",
+    "goles_ultima_temporada": 42,
+    "edad": 35,
+    "numero_camiseta": 9,
+    "altura_cm": 185
+  },
+  {
+    "id": 8,
+    "nombre": "Pedri",
+    "equipo_actual": "FC Barcelona",
+    "posicion_principal": "Centrocampista",
+    "nacionalidad": "España",
+    "goles_ultima_temporada": 6,
+    "edad": 21,
+    "numero_camiseta": 8,
+    "altura_cm": 174
+  },
+  {
+    "id": 9,
+    "nombre": "Raphinha",
+    "equipo_actual": "FC Barcelona",
+    "posicion_principal": "Extremo Izquierdo",
+    "nacionalidad": "Brasil",
+    "goles_ultima_temporada": 34,
+    "edad": 27,
+    "numero_camiseta": 11,
+    "altura_cm": 176
+  },
+  {
+    "id": 10,
+    "nombre": "Pau Cubarsi",
+    "equipo_actual": "FC Barcelona",
+    "posicion_principal": "Defensa",
+    "nacionalidad": "España",
+    "goles_ultima_temporada": 1,
+    "edad": 17,
+    "numero_camiseta": 3,
+    "altura_cm": 184
+  },
+  {
+    "id": 11,
+    "nombre": "Julián Alvarez",
+    "equipo_actual": "Atletico de Madrid",
+    "posicion_principal": "Delantero",
+    "nacionalidad": "Argentina",
+    "goles_ultima_temporada": 29,
+    "edad": 24,
+    "numero_camiseta": 9,
+    "altura_cm": 170
+  },
+  {
+    "id": 12,
+    "nombre": "Antoine Griezmann",
+    "equipo_actual": "Atletico de Madrid",
+    "posicion_principal": "Delantero",
+    "nacionalidad": "Francia",
+    "goles_ultima_temporada": 17,
+    "edad": 33,
+    "numero_camiseta": 7,
+    "altura_cm": 176
+  },
+  {
+    "id": 13,
+    "nombre": "Baena",
+    "equipo_actual": "Atletico de Madrid",
+    "posicion_principal": "Extremo Izquierdo",
+    "nacionalidad": "España",
+    "goles_ultima_temporada": 7,
+    "edad": 22,
+    "numero_camiseta": 16,
+    "altura_cm": 172
+  },
+  {
+    "id": 14,
+    "nombre": "Marcos LLorente",
+    "equipo_actual": "Atletico de Madrid",
+    "posicion_principal": "Lateral Derecho",
+    "nacionalidad": "España",
+    "goles_ultima_temporada": 5,
+    "edad": 29,
+    "numero_camiseta": 14,
+    "altura_cm": 184
+  },
+  {
+    "id": 15,
+    "nombre": "Johnny Cardoso",
+    "equipo_actual": "Atletico de Madrid",
+    "posicion_principal": "Centrocampista",
+    "nacionalidad": "Estados Unidos",
+    "goles_ultima_temporada": 4,
+    "edad": 22,
+    "numero_camiseta": 5,
+    "altura_cm": 185
+  }
+]
